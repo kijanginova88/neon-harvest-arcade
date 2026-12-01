@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Harvest — arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #04060f;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #wrap {
+    position: relative;
+    width: min(100vw, calc(100vh * 1.6));
+    aspect-ratio: 8 / 5;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    background: #070b1e;
+  }
+  #hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -26px;
+    text-align: center;
+    color: #5c6b85;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    user-select: none;
+  }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+    <div id="hint">WASD / arrows to fly &middot; mouse to aim &middot; hold click or Space to fire &middot; P pause &middot; M mute</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
